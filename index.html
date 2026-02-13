@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;600&display=swap"
+        rel="stylesheet">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Background Elements -->
+    <div class="heart-bg"></div>
+    <button id="musicToggle" class="music-btn">🎵 Play Music</button>
+    <audio id="bgMusic" loop autoplay>
+        <source src="assets/music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Phase 1: Proposal -->
+    <div id="proposal" class="container active">
+        <h1>Will you be my Valentine?</h1>
+        <div class="cartoon-container">
+            <!-- Phase 1 Photo -->
+            <img src="assets/first.jpeg" alt="Us" class="cartoon-img">
+        </div>
+        <div class="buttons">
+            <button id="yesBtn">Yes! ❤️</button>
+            <button id="noBtn">No 💔</button>
+        </div>
+    </div>
+
+    <!-- Phase 2: Gallery -->
+    <div id="gallery" class="container hidden">
+        <h2>Our Beautiful Journey</h2>
+        <div class="slideshow-container">
+            <!-- Content Injected via JS -->
+            <div id="slideContent" class="slide-content fade"></div>
+
+            <p id="caption">Caption here</p>
+            <div class="controls">
+                <button id="prevBtn">❮</button>
+                <button id="nextBtn">❯</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Phase 3: The Task (Quiz) -->
+    <div id="task" class="container hidden">
+        <h2>Prove Your Love! 😉</h2>
+        <p>Answer these 3 questions to unlock your gift.</p>
+
+        <div id="quiz-container">
+            <div class="question-box" id="q1">
+                <p>1. Where did we first meet?</p>
+                <input type="text" id="a1" placeholder="Your answer...">
+            </div>
+            <div class="question-box hidden" id="q2">
+                <p>2. What is my BirthDate?</p>
+                <input type="text" id="a2" placeholder="Your answer...">
+            </div>
+            <div class="question-box hidden" id="q3">
+                <p>3. What is our anniversary date? (DD/MM)</p>
+                <input type="text" id="a3" placeholder="Your answer...">
+            </div>
+            <p id="quiz-error" class="error-msg"></p>
+            <button id="submitQuiz" class="primary-btn">Submit Answer</button>
+        </div>
+    </div>
+
+    <!-- Phase 4: Love Letter -->
+    <div id="letter" class="container hidden">
+        <div class="letter-paper">
+            <h2>My Dearest Husband,</h2>
+            <!-- Cute Cartoon Added -->
+            <div style="text-align: center; margin-bottom: 20px;">
+                <img src="assets/cute_couple_cartoon_phase.gif" alt="Cute Us"
+                    style="max-width: 150px; border-radius: 10px;">
+            </div>
+            <p>
+                My Suphil,
+
+                Since 2014, you’ve been my greatest blessing. What started as two hearts in love has grown into a
+                beautiful world — with Aerian, Naeira, Raeian, and now our little miracle waiting to arrive.
+
+                You are my strength, my peace, my home.
+
+                In every lifetime, I would still choose you — again and again.
+            </p>
+            <p>
+                Happy Valentine’s Day, my forever. ❤️ <br>
+                Yours always, <br>
+                <strong> Sharu</strong>
+            </p>
+        </div>
+        <button id="restartBtn" class="secondary-btn">Replay ❤️</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
